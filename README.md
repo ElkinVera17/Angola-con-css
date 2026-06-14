@@ -14,43 +14,8 @@ ESPE Members: Compartir suscripciones (Netflix, Spotify, etc.) para ahorrar cost
 El nombre "Angola" hace referencia al sector donde se ubica la universidad, buscando crear un sentido de pertenencia y comunidad.
 
 Estructura de carpetas
-text
-Angola-Campus-ESPE/
-│
-├── index.html                      # Pagina de login
-├── Principal/
-│   └── Angola.html                 # Pagina principal (dashboard)
-│
-├── pages/
-│   ├── ESPEAcademic.html           # Modulo academico
-│   ├── ESPEDeportes.html           # Modulo deportes
-│   ├── ESPEMarket.html             # Modulo market
-│   ├── ESPEMembers.html            # Modulo membresias
-│   └── registro.html               # Registro de usuarios
-│
-├── Confirmacion/
-│   └── Pdf_Descargado.html         # Pantalla de confirmacion de descarga
-│
-├── css/
-│   ├── general.css                 # Estilos globales y normalizacion
-│   ├── login.css                   # Estilos especificos del login
-│   ├── registro.css                # Estilos del formulario de registro
-│   ├── angola.css                  # Estilos de la pagina principal
-│   ├── ESPEAcademic.css            # Estilos del modulo academico
-│   ├── ESPEDeportes.css            # Estilos del modulo deportes
-│   ├── ESPEMarket.css              # Estilos del modulo market
-│   └── ESPEMembers.css             # Estilos del modulo membresias
-│
-├── img/                            # Imagenes del proyecto
-│   ├── espe.png                    # Logo institucional
-│   ├── Login/                      # Recursos del login
-│   ├── Angola/                     # Recursos de pagina principal
-│   ├── ESPEAcademic/               # Recursos modulo academico
-│   ├── ESPEDeportes/               # Recursos modulo deportes
-│   ├── ESPEMarket/                 # Recursos modulo market
-│   └── ESPEMembers/                # Recursos modulo membresias
-│
-└── README.md                       # Este archivo
+<img width="278" height="394" alt="image" src="https://github.com/user-attachments/assets/38a0583a-3ef9-4704-82e7-6a40c2acd3fc" />
+
 Tecnologias utilizadas
 Tecnologia	Uso
 HTML5	Estructura semantica del sitio
