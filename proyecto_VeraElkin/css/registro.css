@@ -44,10 +44,11 @@ body {
    Etiqueta decorativa que identifica la sección.
    ============================================================ */
 .registrate legend {
-    background: #0b7231;
-    color: white;
+    background: transparent;
+    color: rgb(0, 0, 0);
     padding: 6px 18px;
-    border-radius: 40px;
+    border-radius: 12px;
+   border-style: dashed;
     font-size: 1rem;
 }
 
@@ -73,7 +74,7 @@ body {
     border: 1px solid #c0d6c0;
     border-radius: 28px;
     padding: 10px 15px;
-    width: 240px;
+    width: 100%;
 }
 
 
@@ -123,4 +124,50 @@ nav a {
     background: #0b7231;
     border-radius: 40px;
     padding: 8px 24px;
+}
+
+/* ============================================================
+   MEJORA: ALINEACIÓN DE CAMPOS CON GRID
+   ============================================================ */
+.registrate form {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.registrate fieldset {
+    display: grid;
+    gap: 12px;
+    padding: 24px;
+}
+
+
+
+.registrate label {
+    display: inline-block;
+    width: auto;
+    text-align: left;
+    margin-right: 0;
+}
+
+/* Para los grupos que no tienen estructura de grid, se mantiene */
+.registrate input, 
+.registrate select {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Botón centrado */
+.registrate input[type="submit"] {
+    display: block;
+    margin: 20px auto 0;
+    width: auto;
+    min-width: 150px;
+}
+
+@media (min-width: 900px){
+
+    .registrate fieldset{
+        grid-template-columns: 1fr 1fr;
+    }
+
 }

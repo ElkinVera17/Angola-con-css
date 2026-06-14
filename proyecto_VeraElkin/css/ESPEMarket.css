@@ -48,7 +48,7 @@ body {
 .cards-productos {
     display: flex;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 24px;
     justify-content: center;
     margin: 25px 0;
 }
@@ -181,17 +181,23 @@ body {
    BLOQUE 13: GALERÍA DE PRODUCTOS
    Distribuye y estiliza las imágenes destacadas.
    ============================================================ */
-.galeria-productos {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 15px;
-    justify-content: center;
+
+/*antes flex-ahora grid*/
+   .galeria-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--card-bg-light);
+    border-radius: 24px;
 }
 
 .galeria-productos img {
     width: 150px;
     height: 150px;
-    object-fit: cover;
+    object-fit: cover; /*sin deformar*/
     border-radius: 20px;
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
 }
