@@ -26,14 +26,15 @@ header {
 .welcome {
     background: linear-gradient(120deg, #ffffff 0%, #fef9e6 100%);
     border: 1px solid #dad2b0;
-    border-radius: 24px;
-    padding: 32px 24px;
-    margin-bottom: 32px;
+    border-radius: 20px;
+    padding: 24px 16px;
+    margin-bottom: 20px;
 }
 
 .welcome h2 {
     color: #1a472a;
     font-family: 'Georgia', 'Times New Roman', serif;
+    font-size: 1.2rem;
 }
 
 .welcome i {
@@ -62,7 +63,6 @@ header {
     font-size: 1.1rem;
 }
 
-
 /* ============================================================
    BLOQUE 5: FORMULARIO DE BÚSQUEDA
    Personaliza los controles de búsqueda.
@@ -71,17 +71,16 @@ header {
 .search-section fieldset {
     background: white;
     border: 1px solid #d4d0be;
-    border-radius: 24px;
-    padding: 24px;
+    border-radius: 20px;
+    padding: 16px 14px;
 }
 
 .search-section legend {
     background: #187fab;
     color: white;
-    border-radius: 6px;
-    padding: 6px 20px;
-    font-size: 0.9rem;
-    letter-spacing: 1px;
+    border-radius: 8px;
+    padding: 4px 16px;
+    font-size: 0.85rem;
 }
 
 .search-section input,
@@ -109,8 +108,8 @@ header {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 28px;
-    margin: 32px 0;
+    gap: 16px;
+    margin: 16px 0;
 }
 
 
@@ -122,38 +121,37 @@ header {
 .card {
     background: #ffffff;
     border: 1px solid #e2dbc8;
-    border-radius: 24px;
-    padding: 20px 16px;
-    width: 300px;
-    height: auto;
+    border-radius: 20px;
+    padding: 16px 12px;
+    width: 100%;
+    max-width: 100%;
 }
 
 .card:hover {
     border-color: #0b7231;
-    transform: translateY(-5px);
+    transform: translateY(-3px);
 }
 
 .card img {
     background: #eef2e8;
     padding: 12px;
     border-radius: 60px;
-    width: 70px;
-    height: 70px;
-    margin-bottom: 16px;
+    width: 60px;
+    height: 60px;
+    margin-bottom: 12px;
 }
 
 .card h3 {
     color: #0b4f2c;
-    font-size: 1.25rem;
+    font-size: 1.05rem;
     font-weight: 600;
-    padding-bottom: 0;
 }
 
 .card p {
     background: #f8f5ec;
     border-radius: 20px;
-    padding: 10px 14px;
-    font-size: 0.85rem;
+    padding: 8px 12px;
+    font-size: 0.8rem;
     color: #4a4a3a;
 }
 
@@ -169,14 +167,16 @@ header {
    ============================================================ */
 
 .btn-download {
+    display: inline-block;
     background: #0b7231;
-    border-radius: 24px;
-    padding: 16px 24px;
+    border-radius: 30px;
+    padding: 10px 20px;
     font-weight: 600;
     color: white;
     font-size: 0.75rem;
-    letter-spacing: 1px;
-    
+    text-decoration: none;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
 }
 
 .btn-download:hover {
@@ -224,24 +224,26 @@ footer {
    Ajusta formularios y tarjetas en pantallas pequeñas.
    ============================================================ */
 
-@media (max-width: 768px) {
-
+@media (min-width: 768px) {
     .card {
-        margin: 0 auto 20px;
+        width: 300px;
+        padding: 20px 16px;
     }
 
-    .search-section label {
-        width: 100%;
-        text-align: left;
-        margin-bottom: 6px;
+    .cards-container {
+        gap: 28px;
+    }
+
+    .card img {
+        width: 70px;
+        height: 70px;
     }
 
     .search-section input,
     .search-section select {
-        width: 100%;
+        width: 60%;
     }
 }
-
 
 /* ============================================================
    BLOQUE 12: BOTÓN VOLVER ARRIBA

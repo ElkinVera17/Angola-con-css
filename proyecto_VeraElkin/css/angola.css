@@ -6,15 +6,16 @@
 .bienvenido {
     background-color: #f7fff4;
     border-left: 6px solid #0b7231;
-    padding: 30px 20px;
-    margin-bottom: 30px;
-    border-radius: 8px;
+    padding: 20px 16px;
+    margin-bottom: 20px;
+    border-radius: 12px;
     text-align: center;
 }
 
 .bienvenido h2 {
     color: var(--espe-green);
-    margin-bottom: 15px;
+    margin-bottom: 12px;
+    font-size: 1.3rem;
 }
 
 
@@ -29,14 +30,13 @@
     flex-wrap: wrap;
     flex-direction: row;
     justify-content: center;
-    gap: 24px;
-    margin: 32px 0;
-    background-color: transparent;
+    gap: 16px;
+    margin: 16px 0;
 }
 
 .cards-container .card {
-    flex: 1 1 280px;
-    max-width: 320px;
+    flex: 1 1 100%;
+    max-width: 100%;
 }
 
 
@@ -47,12 +47,13 @@
 
 .card {
     background: white;
-    border-radius: 12px;
+    border-radius: 16px;
     padding: 0;
-    margin-bottom: 20px;
+    margin-bottom: 16px;
     border: 1px solid #ddd;
     transition: 0.2s;
     overflow: hidden;
+    width: 100%;
 }
 
 .card:hover {
@@ -70,11 +71,10 @@
 
 .card img {
     width: 100%;
-    height: 160px;
+    height: 140px;
     object-fit: cover;
-    border-radius: 8px ;
-    margin-bottom: 0;
-    object-position: center;
+    border-radius: 16px 16px 0 0;
+    display: block;
 }
 
 
@@ -85,23 +85,19 @@
 
 .card h3 {
     color: var(--espe-green);
-    margin: 15px 15px 10px;
+    margin: 12px 14px 8px;
+    font-size: 1.1rem;
 }
 
 .card p {
     background-color: #fff8e6;
     border-left: 6px solid var(--espe-green);
-    padding: 12px 15px;
-    margin: 0 15px 15px;
-    border-radius: 6px;
-    font-size: 0.9rem;
+    padding: 10px 14px;
+    margin: 0 14px 14px;
+    border-radius: 8px;
+    font-size: 0.85rem;
 }
 
-.card-link {
-    text-decoration: none;
-    color: inherit;
-    display: block;
-}
 
 
 /* ============================================================
@@ -110,19 +106,17 @@
    ============================================================ */
 
 aside {
-
     background-color: #fff8e6;
     border-left: 6px solid #dba112;
-    padding: 20px;
-    margin: 20px auto;
-    max-width: 1200px;
-    border-radius: 8px;
+    padding: 16px 14px;
+    margin: 16px 0;
+    border-radius: 12px;
 }
 
 aside h2 {
     color: #dba112;
-    margin-bottom: 15px;
-    font-size: 1.3rem;
+    margin-bottom: 12px;
+    font-size: 1.1rem;
 }
 
 aside p {
@@ -143,9 +137,9 @@ aside hr {
 .info-section {
     background-color: #f7fff4;
     border-left: 6px solid var(--espe-green, #0b7231);
-    padding: 15px 20px;
-    margin: 25px 0;
-    border-radius: 8px;
+    padding: 12px 16px;
+    margin: 16px 0;
+    border-radius: 12px;
 }
 
 .info-section summary {
@@ -166,7 +160,7 @@ aside hr {
 
 .location-section {
     text-align: center;
-    margin: 30px 0;
+    margin: 20px 0;
     background-color: #0b7231;
 }
 
@@ -176,9 +170,9 @@ aside hr {
 }
 
 .location-card {
-    display: inline-block;
+    display: block;
     background: white;
-    border-radius: 12px;
+    border-radius: 16px;
     overflow: hidden;
     border: 1px solid #ddd;
     transition: 0.2s;
@@ -193,7 +187,6 @@ aside hr {
 
 .location-card img {
     width: 100%;
-    max-width: 500px;
     height: auto;
     display: block;
 }
@@ -203,6 +196,7 @@ aside hr {
     padding: 12px;
     background-color: #f7fff4;
     color: var(--espe-green, #0b7231);
+    font-weight: bold;
 }
 
 /* ============================================================
@@ -212,16 +206,19 @@ aside hr {
 
 .Arriba {
     position: fixed;
-    bottom: 20px;
-    right: 20px;
+    bottom: 16px;
+    right: 16px;
     background-color: var(--espe-green);
-    color: var(--white);
-    width: 45px;
-    height: 45px;
+    color: white;
+    width: 48px;
+    height: 48px;
     border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    z-index: 999;
 }
 
 
@@ -233,23 +230,28 @@ aside hr {
    pequeñas como celulares.
    ============================================================ */
 
-@media (max-width: 700px) {
-    .cards-container {
-        flex-direction: row;
-        justify-content: center;
+@media (min-width: 700px) {
+    .cards-container .card {
+        flex: 1 1 280px;
+        max-width: 320px;
+    }
+
+    .card img {
+        height: 160px;
+    }
+
+    .location-card {
+        display: inline-block;
+        max-width: 500px;
     }
 }
 
-/* ============================================================
-   BLOQUE 11: PANTALLAS ANCHAS
-   Aumenta la altura de las imágenes para evitar que se vean
-   demasiado aplastadas en monitores grandes.
-   ============================================================ */
-
 @media (min-width: 1200px) {
-
     .card img {
         height: 240px;
     }
 
+    .cards-container {
+        gap: 24px;
+    }
 }
