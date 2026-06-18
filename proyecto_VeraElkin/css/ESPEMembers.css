@@ -129,6 +129,9 @@ aside p {
     font-size: 0.9rem;
     margin-bottom: 15px;
 }
+.bg-success {
+    background-color: var(--espe-green) !important; /* #0b7231 */
+}
 
 
 /* ============================================================
@@ -225,4 +228,18 @@ aside p {
     display: flex;
     align-items: center;
     justify-content: center;
+}
+
+.card-img-top{
+    height: 180px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card{
+    width: 18rem;
+}
+
+.card .list-group{
+    min-height: 180px;
 }

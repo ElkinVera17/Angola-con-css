@@ -91,12 +91,6 @@ header {
     background: #fefcf5;
 }
 
-.search-section button {
-    background: #0b7231;
-    border-radius: 40px;
-    padding: 10px 28px;
-    font-weight: bold;
-}
 
 
 /* ============================================================
@@ -258,9 +252,22 @@ footer {
     color: var(--white);
     width: 45px;
     height: 45px;
-    border-radius: 50%;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
+.colorpiel{
+    background: #f8f5ec;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+    color: #4a4a3a;
+}
+
+.colorAcademic{
+background: #187fab;
+color : #fff;
+    padding: 8px 12px;
+    font-size: 0.8rem;
+
+}

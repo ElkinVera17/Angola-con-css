@@ -1,233 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+    <!-- META-->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>ESPEMembers</title>
+    <!-- Boostrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- CSS-->
     <link rel="stylesheet" href="../css/general.css">
-<link rel="stylesheet" href="../css/ESPEMembers.css">
+    <link rel="stylesheet" href="../css/ESPEMembers.css">
+    <!-- ICONOS-->
+    <link rel="icon" href="../img/ESPEMembers/Miembros.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-    <link rel="icon" href="../img/ESPEMembers/Miembros.ico" type="image/x-icon">  
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" > 
+
 </head>
 
-<body ><!-- style="text-align: center; font-family:Arial;" -->
+<body>
 
-    <header ><!-- style="text-align: center;" -->
+    <header>
         <h1>ESPE Members</h1>
     </header>
 
-    <figure ><!-- style="text-align: center;" -->
+    <figure>
         <img src="../img/espe.png" alt="Logo Espe" width="200" height="100">
         <figcaption>Universidad de las Fuerzas Armadas Espe</figcaption>
     </figure>
 
-    <nav ><!-- style="background-color: rgb(11, 114, 49);" -->
-         <a href="../Principal/Angola.html" ><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" --> <i class="fa-solid fa-house"></i> Página Principal </a>
-        <a href="../pages/ESPEAcademic.html" ><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" --> <i class="fa-solid fa-graduation-cap"></i> Academico </a>
-        <a href="../pages/ESPEDeportes.html" ><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" --> <i class="fa-solid fa-futbol"></i> Deportes </a>
-        <a href="../pages/ESPEMarket.html" ><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" --> <i class="fa-solid fa-cart-shopping"></i> Market </a>
-        <a href="#" ><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" --> <i class="fa-solid fa-users"></i> Members </a>
-        <a href="../index.html" ><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" --> <i class="fa-solid fa-sign-out-alt"></i> Salir </a>
+    <nav>
+        <a href="../Principal/Angola.html"><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" -->
+            <i class="fa-solid fa-house"></i> Página Principal </a>
+        <a href="../pages/ESPEAcademic.html"><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" -->
+            <i class="fa-solid fa-graduation-cap"></i> Academico </a>
+        <a href="../pages/ESPEDeportes.html"><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" -->
+            <i class="fa-solid fa-futbol"></i> Deportes </a>
+        <a href="../pages/ESPEMarket.html"><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" -->
+            <i class="fa-solid fa-cart-shopping"></i> Market </a>
+        <a href="#"> <i class="fa-solid fa-users"></i> Members </a>
+        <a href="../index.html"><!-- style="color:aliceblue ; text-decoration:none ; margin-right: 10px;" --> <i
+                class="fa-solid fa-sign-out-alt"></i> Salir </a>
     </nav>
 
-    <aside ><!-- style = "background-color: rgba(71, 59, 59, 0.164); margin: 20px; padding: 20px; border-radius: 8px;" -->
+
+    <main>
+
+        <aside>
             <h2>Bienvenido a ESPEMembers</h2>
-            <i><i class="fa-solid fa-users fa-3x"></i></i>
-            <p>  Sube de status con lo mas premium al mejor precio compartido </p>
+            <i class="fa-solid fa-users fa-3x"></i>
+            <p>Sube de status con lo más premium al mejor precio compartido</p>
         </aside>
 
-   <!-- Buscar y Publicar -->
-<section class="BuscaryPublicar" ><!-- style="text-align: center;" -->
+        <!-- Carousel -->
 
-    <!-- Buscar -->
-    <form action="#"
-          method="get"
-          ><!-- style="width: 45%; display: inline-block; vertical-align: top; margin: 10px;" -->
+        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <h2> Bienvenido a ESPEMembers </h2>
+                    <p> El lugar mas <b>exclusiv </b> de la ESPE </p>
+                </div>
+                <div class="carousel-item">
+                    <video src="../video/6474633-uhd_4096_2160_25fps.mp4" class="d-block w-100" alt="Video elegante">
+                </div>
+                <div class="carousel-item">
+                    <img src="../img/ESPEMembers/epic.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="../img/ESPEMembers/netflix.png" class="d-block w-100" alt="...">
+                </div>
+            </div>
 
-        <fieldset>
 
-            <legend>Buscar Membresías</legend>
-
-            <label for="nombre">Nombre:</label>
-
-            <input type="text"
-                   id="nombre"
-                   name="Nombre"
-                   placeholder="Nombre de la membresía">
-
-            <br><br>
-
-            <label for="precio">Precio máximo:</label>
-
-            <input type="number"
-                   id="precio"
-                   name="Precio"
-                   placeholder="Precio máximo">
-
-            <br><br>
-
-            <button type="submit">
-                Buscar
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
             </button>
-
-        </fieldset>
-
-    </form>
-
-    <!-- Publicar -->
-    <form action="#"
-          method="get"
-          ><!-- style="width: 45%; display: inline-block; vertical-align: top; margin: 10px; border-radius: 8px;" -->
-
-        <fieldset>
-
-            <legend>Publicar Membresía</legend>
-
-            <label for="servicio">Servicio:</label>
-
-            <input type="text"
-                   id="servicio"
-                   name="Servicio"
-                   placeholder="Netflix, Spotify...">
-
-            <br><br>
-
-            <label for="nuevoPrecio">Precio:</label>
-
-            <input type="number"
-                   id="nuevoPrecio"
-                   name="NuevoPrecio"
-                   placeholder="Precio por persona">
-
-            <br><br>
-
-            <label for="espacios">Espacios:</label>
-
-            <input type="number"
-                   id="espacios"
-                   name="Espacios"
-                   placeholder="Cantidad">
-
-            <br><br>
-
-            <button type="submit">
-                Publicar
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
             </button>
-
-        </fieldset>
-
-    </form>
-
-</section>
-
-<!-- Membresías -->
-<main>
-
-    <aside>
-        <h2>Bienvenido a ESPEMembers</h2>
-        <i class="fa-solid fa-users fa-3x"></i>
-        <p>Sube de status con lo más premium al mejor precio compartido</p>
-    </aside>
-
-    <!-- Buscar y Publicar -->
-    <section class="formularios-members">
-        <form action="#" method="get" class="form-buscar">
-            <fieldset>
-                <legend>Buscar Membresías</legend>
-                <label for="nombre">Nombre:</label>
-                <input type="text" id="nombre" name="Nombre" placeholder="Netflix, Spotify...">
-                <br><br>
-                <label for="precio">Precio máximo:</label>
-                <input type="number" id="precio" name="Precio" placeholder="Precio máximo">
-                <br><br>
-                <button type="submit">Buscar</button>
-            </fieldset>
-        </form>
-
-        <form action="#" method="get" class="form-publicar">
-            <fieldset>
-                <legend>Publicar Membresía</legend>
-                <label for="servicio">Servicio:</label>
-                <input type="text" id="servicio" name="Servicio" placeholder="Netflix, Spotify...">
-                <br><br>
-                <label for="nuevoPrecio">Precio:</label>
-                <input type="number" id="nuevoPrecio" name="NuevoPrecio" placeholder="Precio por persona">
-                <br><br>
-                <label for="espacios">Espacios:</label>
-                <input type="number" id="espacios" name="Espacios" placeholder="Cantidad">
-                <br><br>
-                <button type="submit">Publicar</button>
-            </fieldset>
-        </form>
-    </section>
-
-    <!-- Listado de membresías (tarjetas dentro de articles) -->
-    <section class="membresias-container">
-        <h2>Membresías disponibles</h2>
-        <div class="cards-members">
-
-            <article class="card-members">
-                <div class="card-header">
-                    <h3>Netflix Premium</h3>
-                    <p>Organizado por Ana Rodríguez</p>
-                </div>
-                <div class="card-body">
-                    <p class="espacios">Espacios disponibles: <strong>2/4</strong></p>
-                    <ul>
-                        <li>4K Ultra HD</li>
-                        <li>Hasta 4 pantallas</li>
-                        <li>Descargas ilimitadas</li>
-                    </ul>
-                    <p class="precio">$3.50 <span>/mes</span></p>
-                    <a href="#" class="btn-unirse">Unirse</a>
-                </div>
-            </article>
-
-            <article class="card-members">
-                <div class="card-header">
-                    <h3>Spotify Familiar</h3>
-                    <p>Organizado por Carlos Méndez</p>
-                </div>
-                <div class="card-body">
-                    <p class="espacios">Espacios disponibles: <strong>1/6</strong></p>
-                    <ul>
-                        <li>Sin anuncios</li>
-                        <li>Música offline</li>
-                        <li>Calidad Premium</li>
-                    </ul>
-                    <p class="precio">$2.00 <span>/mes</span></p>
-                    <a href="#" class="btn-unirse">Unirse</a>
-                </div>
-            </article>
-
-            <article class="card-members">
-                <div class="card-header">
-                    <h3>Amazon Prime</h3>
-                    <p>Organizado por Laura Torres</p>
-                </div>
-                <div class="card-body">
-                    <p class="espacios">Espacios disponibles: <strong>3/5</strong></p>
-                    <ul>
-                        <li>Prime Video</li>
-                        <li>Prime Music</li>
-                        <li>Envíos gratis</li>
-                    </ul>
-                    <p class="precio">$2.50 <span>/mes</span></p>
-                    <a href="#" class="btn-unirse">Unirse</a>
-                </div>
-            </article>
-
         </div>
-    </section>
 
-</main>
-<a href="#" class="arriba"><i class="fa-solid fa-arrow-up"></i></a>
-<br><br>
+        <!-- Buscar y Publicar -->
+        <section class="formularios-members">
+            <form action="#" method="get" class="form-buscar">
+                <fieldset>
+                    <legend>Buscar Membresías</legend>
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="Nombre" placeholder="Netflix, Spotify...">
+                    <br><br>
+                    <label for="precio">Precio máximo:</label>
+                    <input type="number" id="precio" name="Precio" placeholder="Precio máximo">
+                    <br><br>
+                    <button type="submit">Buscar</button>
+                </fieldset>
+            </form>
 
-    <footer ><!-- style="background-color: rgb(11, 114, 49); color: white; padding: 10px; width: 100%; text-align: center;" -->
+            <form action="#" method="get" class="form-publicar">
+                <fieldset>
+                    <legend>Publicar Membresía</legend>
+                    <label for="servicio">Servicio:</label>
+                    <input type="text" id="servicio" name="Servicio" placeholder="Netflix, Spotify...">
+                    <br><br>
+                    <label for="nuevoPrecio">Precio:</label>
+                    <input type="number" id="nuevoPrecio" name="NuevoPrecio" placeholder="Precio por persona">
+                    <br><br>
+                    <label for="espacios">Espacios:</label>
+                    <input type="number" id="espacios" name="Espacios" placeholder="Cantidad">
+                    <br><br>
+                    <button type="submit">Publicar</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- Listado de membresías (tarjetas dentro de articles) -->
+        <section class="membresias-container">
+            <h2>Membresías disponibles</h2>
+            <!-- cards-members -->
+            <div class="d-flex flex-wrap justify-content-center gap-4">
+
+                <!-- Tarjeta 1: Netflix -->
+                <div class="card shadow-sm h-100 rounded" style="width: 18rem;">
+                    <img src="../img/ESPEMembers/Netflix-Logo.jpg" class="card-img-top" alt="Netflix">
+                    <div class="card-body text-center">
+                        <h5 class="card-title bg-success text-white p-2 rounded">Netflix Premium</h5>
+                        <p class="card-text mt-2">Organizado por Ana Rodríguez</p>
+                        <p class="espacios">
+                            <i class="fa-regular fa-user me-1"></i> Espacios: 2/4
+                        </p>
+                    </div>
+                    <ul class="list-group list-group-flush text-center">
+                        <li class="list-group-item"><i class="fa-solid fa-display me-2"></i> 4K Ultra HD</li>
+                        <li class="list-group-item"><i class="fa-solid fa-mobile-screen me-2"></i> Hasta 4 pantallas
+                        </li>
+                        <li class="list-group-item"><i class="fa-solid fa-download me-2"></i> Descargas ilimitadas</li>
+                        <li class="list-group-item fw-bold text-warning fs-5">
+                            <i class="fa-solid fa-coins me-2"></i> $3.50 <small class="text-muted fs-6">/mes</small>
+                        </li>
+                    </ul>
+                    <div class="card-body text-center mt-auto">
+                        <a href="#" class="btn btn-success w-100">
+                            <i class="fa-regular fa-circle-check me-2"></i> Unirse
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2: Spotify -->
+                <div class="card shadow-sm h-100" style="width: 18rem;">
+                    <img src="../img/ESPEMembers/Spotify.png" class="card-img-top" alt="Spotify">
+                    <div class="card-body text-center">
+                        <h5 class="card-title bg-success text-white p-2 rounded">Spotify Familiar</h5>
+                        <p class="card-text mt-2">Organizado por Carlos Méndez</p>
+                        <p class="espacios">
+                            <i class="fa-regular fa-user me-1"></i> Espacios: 1/6
+                        </p>
+                    </div>
+                    <ul class="list-group list-group-flush text-center">
+                        <li class="list-group-item"><i class="fa-solid fa-ban me-2"></i> Sin anuncios</li>
+                        <li class="list-group-item"><i class="fa-solid fa-wifi me-2"></i> Música offline</li>
+                        <li class="list-group-item"><i class="fa-solid fa-star me-2"></i> Calidad Premium</li>
+                        <li class="list-group-item fw-bold text-warning fs-5">
+                            <i class="fa-solid fa-coins me-2"></i> $2.00 <small class="text-muted fs-6">/mes</small>
+                        </li>
+                    </ul>
+                    <div class="card-body text-center mt-auto">
+                        <a href="#" class="btn btn-success w-100">
+                            <i class="fa-regular fa-circle-check me-2"></i> Unirse
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3: Amazon Prime -->
+                <div class="card shadow-sm h-100" style="width: 18rem;">
+                    <img src="../img/ESPEMembers/AmazonPrime.webp" class="card-img-top" alt="Amazon Prime">
+                    <div class="card-body text-center">
+                        <h5 class="card-title bg-success text-white p-2 rounded">Amazon Prime</h5>
+                        <p class="card-text mt-2">Organizado por Laura Torres</p>
+                        <p class="espacios">
+                            <i class="fa-regular fa-user me-1"></i> Espacios: 3/5
+                        </p>
+                    </div>
+                    <ul class="list-group list-group-flush text-center">
+                        <li class="list-group-item"><i class="fa-solid fa-video me-2"></i> Prime Video</li>
+                        <li class="list-group-item"><i class="fa-solid fa-music me-2"></i> Prime Music</li>
+                        <li class="list-group-item"><i class="fa-solid fa-truck me-2"></i> Envíos gratis</li>
+                        <li class="list-group-item fw-bold text-warning fs-5">
+                            <i class="fa-solid fa-coins me-2"></i> $2.50 <small class="text-muted fs-6">/mes</small>
+                        </li>
+                    </ul>
+                    <div class="card-body text-center mt-auto">
+                        <a href="#" class="btn btn-success w-100">
+                            <i class="fa-regular fa-circle-check me-2"></i> Unirse
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+
+            </div>
+        </section>
+
+    </main>
+    <a href="#" class="arriba"><i class="fa-solid fa-arrow-up"></i></a>
+    <br><br>
+
+
+    <footer>
+        <!-- style="background-color: rgb(11, 114, 49); color: white; padding: 10px; width: 100%; text-align: center;" -->
         <p>&copy; 2026 Espe. Todos los derechos reservados</p>
     </footer>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
 </body>
+
 </html>
