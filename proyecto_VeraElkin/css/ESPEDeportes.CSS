@@ -271,3 +271,8 @@ progress::-webkit-progress-value {
     align-items: center;
     justify-content: center;
 }
+
+.btn-outline-warning{
+    color: #ffcd94;
+    border-color: #ffcd94;
+}

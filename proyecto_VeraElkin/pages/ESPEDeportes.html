@@ -6,7 +6,8 @@
     <title>ESPEDeportes</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- Boostrap-->
-     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <!-- CSS-->
     <link rel="stylesheet" href="../css/general.css">
     <link rel="stylesheet" href="../css/ESPEDeportes.css">
@@ -44,7 +45,8 @@
 
         <details class="info-details">
             <summary>Beneficios de usar ESPEDeportes</summary>
-            <p>Participar en actividades deportivas te ayuda a mantener un estilo de vida saludable y a construir relaciones sociales</p>
+            <p>Participar en actividades deportivas te ayuda a mantener un estilo de vida saludable y a construir
+                relaciones sociales</p>
         </details>
 
         <details class="info-details">
@@ -72,12 +74,19 @@
                     <input type="text" id="lugar" name="Lugar" placeholder="Lugar del evento">
                     <br><br>
                     <label for="participantes">Participantes:</label>
-                    <input type="number" id="participantes" name="Participantes" min="1" max="30" placeholder="Cantidad">
+                    <input type="number" id="participantes" name="Participantes" min="1" max="30"
+                        placeholder="Cantidad">
                     <br><br>
                     <button type="submit">Buscar</button>
                 </fieldset>
             </form>
         </section>
+
+
+        <div class="alert alert-warning alert-dismissible fade show" role="alert">
+            <strong>Hola Usuario!</strong> Tu gym bro te esta esperando.
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
 
         <h2>Eventos disponibles</h2>
         <div class="cards-container">
@@ -88,8 +97,12 @@
                 <p>Fútbol | Fecha: 2026-04-28 | 8 participantes</p>
                 <p>En la Cancha Principal</p>
                 <progress value="50" max="100"></progress><span> 50%</span>
-                <br><br>
-                <a href="#" class="btn-download">Inscribirse</a>
+
+
+                <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#modalInscripcion">
+                    Inscribirse
+                </button>
+
             </article>
 
             <article class="card">
@@ -98,8 +111,11 @@
                 <p>Básquet | Fecha: 2026-04-30 | 12 participantes</p>
                 <p>En el Coliseo ESPE</p>
                 <progress value="80" max="100"></progress><span> 80%</span>
-                <br><br>
-                <a href="#" class="btn-download">Inscribirse</a>
+
+                <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#modalInscripcion">
+                    Inscribirse
+                </button>
+
             </article>
 
             <article class="card">
@@ -108,8 +124,10 @@
                 <p>Ajedrez | Fecha: 2026-05-02 | 16 participantes</p>
                 <p>En la Biblioteca ESPE</p>
                 <progress value="20" max="100"></progress><span> 20%</span>
-                <br><br>
-                <a href="#" class="btn-download">Inscribirse</a>
+
+                <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#modalInscripcion">
+                    Inscribirse
+                </button>
             </article>
 
             <article class="card">
@@ -118,8 +136,10 @@
                 <p>Ping Pong | Fecha: 2026-05-04 | 10 participantes</p>
                 <p>En el Área Recreativa</p>
                 <progress value="60" max="100"></progress><span> 60%</span>
-                <br><br>
-                <a href="#" class="btn-download">Inscribirse</a>
+
+                <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#modalInscripcion">
+                    Inscribirse
+                </button>
             </article>
 
             <article class="card">
@@ -128,8 +148,10 @@
                 <p>Gym | Fecha: 2026-05-06 | 20 participantes</p>
                 <p>En el Gimnasio ESPE</p>
                 <progress value="40" max="100"></progress><span> 40%</span>
-                <br><br>
-                <a href="#" class="btn-download">Inscribirse</a>
+
+                <button class="btn btn-outline-warning" data-bs-toggle="modal" data-bs-target="#modalInscripcion">
+                    Inscribirse
+                </button>
             </article>
         </div>
 
@@ -213,13 +235,46 @@
 
     </main>
 
+
+
     <footer>
         <p>&copy; 2026 Espe. Todos los derechos reservados</p>
         <p><code>Creado por Elkin Vera</code></p>
     </footer>
 
+    <div class="modal fade" id="modalInscripcion" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Confirmar inscripción</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <div class="modal-body">
+                    ¿Deseas inscribirte en este evento?
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        Cancelar
+                    </button>
+
+                    <button type="button" class="btn btn-warning" data-bs-dismiss="modal">
+                        Confirmar
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
     <a href="#" class="arriba"><i class="fa-solid fa-arrow-up"></i></a>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
 </body>
 
 </html>

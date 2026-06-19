@@ -257,6 +257,19 @@ body {
     justify-content: center;
 }
 
+.Carrito{
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: var(--espe-green);
+    color: var(--white);
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 /* ============================================================
    BLOQUE 16: Titulo ID 
    ============================================================ */

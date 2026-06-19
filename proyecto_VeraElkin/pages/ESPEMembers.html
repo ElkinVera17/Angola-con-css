@@ -53,37 +53,60 @@
             <p>Sube de status con lo más premium al mejor precio compartido</p>
         </aside>
 
-        <!-- Carousel -->
-
-        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+         <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
             <div class="carousel-inner">
+                
+                <!-- Slide 1: TEXTO -->
                 <div class="carousel-item active">
-                    <h2> Bienvenido a ESPEMembers </h2>
-                    <p> El lugar mas <b>exclusiv </b> de la ESPE </p>
+                    <div class="carousel-fixed-item">
+                        <div class="carousel-text-content">
+                            <h2> <i class="fa-solid fa-crown me-2"></i> Bienvenido a ESPEMembers</h2>
+                            <p>El lugar más <b>exclusivo</b> de la ESPE</p>
+                            <p class="mt-3" style="font-size: 1rem; opacity:0.8;">
+                                <i class="fa-solid fa-circle-check me-1"></i> Comparte y ahorra en tus servicios favoritos
+                            </p>
+                        </div>
+                    </div>
                 </div>
+                
+                <!-- Slide 2: VIDEO -->
                 <div class="carousel-item">
-                    <video src="../video/6474633-uhd_4096_2160_25fps.mp4" class="d-block w-100" alt="Video elegante">
+                    <div class="carousel-fixed-item">
+                        <!-- El video se centrará y se recortará para llenar el contenedor -->
+                        <video src="../video/6474633-uhd_4096_2160_25fps.mp4" autoplay muted loop playsinline>
+                            Tu navegador no soporta el elemento video.
+                        </video>
+                    </div>
                 </div>
+                
+                <!-- Slide 3: IMAGEN 1 (epic.jpg) -->
                 <div class="carousel-item">
-                    <img src="../img/ESPEMembers/epic.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-fixed-item">
+                        <img src="../img/ESPEMembers/epic.jpg" alt="Imagen épica">
+                    </div>
                 </div>
+                
+                <!-- Slide 4: IMAGEN 2 (netflix.png) -->
                 <div class="carousel-item">
-                    <img src="../img/ESPEMembers/netflix.png" class="d-block w-100" alt="...">
+                    <div class="carousel-fixed-item">
+                        <img src="../img/ESPEMembers/netflix.png" alt="Netflix">
+                    </div>
                 </div>
+                
             </div>
 
-
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls"
-                data-bs-slide="prev">
+            <!-- CONTROLES DEL CARRUSEL -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
                 <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Previous</span>
             </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls"
-                data-bs-slide="next">
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
                 <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 <span class="visually-hidden">Next</span>
             </button>
         </div>
+        <!-- FIN DEL CARRUSEL MEJORADO -->
+
 
         <!-- Buscar y Publicar -->
         <section class="formularios-members">
