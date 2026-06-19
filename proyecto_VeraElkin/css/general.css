@@ -505,7 +505,19 @@ footer:last-child {
 
 }
 
+@media (min-width: 1366px) { 
+    body {
+        padding: 0 60px; 
 
+    nav {
+        gap: 20px;
+        padding: 16px 40px;
+    }
 
+    nav a {
+        font-size: 1.1rem;
+        padding: 12px 32px;
+    }
+}
 
-
+}

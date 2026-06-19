@@ -243,6 +243,8 @@ progress::-webkit-progress-value {
 }
 
 
+
+
 /* ============================================================
    BLOQUE 17: SECCIÓN CREAR EVENTO
    Apariencia del fieldset del formulario de creación.
@@ -275,4 +277,12 @@ progress::-webkit-progress-value {
 .btn-outline-warning{
     color: #ffcd94;
     border-color: #ffcd94;
+}
+
+@media (max-width: 768px) {
+
+    .stats-table td progress {
+        display: none;
+    }
+
 }

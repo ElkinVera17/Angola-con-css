@@ -189,20 +189,21 @@
                     <label for="imagen">Imagen:</label>
                     <input type="file" id="imagen" name="Imagen">
 
-                    <legend>Privado</legend>
+                    <legend class="legend-privado">Privado</legend>
 
+            <div class="campo-formulario">
+                <label for="exampleFormControlInput1">Te contactaremos con Email</label>
+                <input type="email" class="form-control" id="exampleFormControlInput1"
+                    placeholder="name@example.com">
+            </div>
 
-                    <div class="mb-3">
-                        <label for="exampleFormControlInput1" class="form-label">Te contactaresmos con Email </label>
-                        <input type="email" class="form-control" id="exampleFormControlInput1"
-                            placeholder="name@example.com">
-                    </div>
-                    <div class="mb-3">
-                        <label for="exampleFormControlTextarea1" class="form-label">Como te ayudamos a creecer
-                            más?</label>
-                        <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
-                    </div>
-                    <button type="submit">Publicar</button>
+            <div class="campo-formulario">
+                <label for="exampleFormControlTextarea1">¿Cómo te ayudamos a crecer más?</label>
+                <textarea class="form-control" id="exampleFormControlTextarea1" rows="3" 
+                    placeholder="Cuéntanos cómo podemos ayudarte..."></textarea>
+            </div>
+
+            <button type="submit">Publicar</button>
                 </fieldset>
 
             </form>
@@ -229,36 +230,36 @@
                 <div class="dropdown mt-3">
 
 
-                   <table class="table table-dark table-hover">
-    <thead>
-    <tr>
-      <th scope="col">#</th>
-      <th scope="col">Objeto</th>
-      <th scope="col">Cantidad</th>
-      <th scope="col">$</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row">1</th>
-      <td>dulce</td>
-      <td>5</td>
-      <td>12</td>
-    </tr>
-    <tr>
-      <th scope="row">1</th>
-      <td>Libro</td>
-      <td>5</td>
-      <td>12</td>
-    </tr>
-    <tr>
-      <th scope="row">1</th>
-      <td>Maquillaje</td>
-      <td>5</td>
-      <td>12</td>
-    </tr>
-  </tbody>
-</table>
+                    <table class="table table-dark table-hover">
+                        <thead>
+                            <tr>
+                                <th scope="col">#</th>
+                                <th scope="col">Objeto</th>
+                                <th scope="col">Cantidad</th>
+                                <th scope="col">$</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>dulce</td>
+                                <td>5</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>Libro</td>
+                                <td>5</td>
+                                <td>12</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">1</th>
+                                <td>Maquillaje</td>
+                                <td>5</td>
+                                <td>12</td>
+                            </tr>
+                        </tbody>
+                    </table>
 
                     <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton"
                         data-bs-toggle="dropdown">
